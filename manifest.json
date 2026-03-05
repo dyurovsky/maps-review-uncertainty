@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Review Uncertainty for Google Maps",
+  "version": "0.1.0",
+  "description": "Shows statistical uncertainty around Google review ratings based on sample size.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/maps/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
